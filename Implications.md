@@ -1,0 +1,1 @@
+## Implications for _don't think. just shoot._
